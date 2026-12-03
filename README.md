@@ -1,46 +1,52 @@
 <div align="center">
 
-  <!-- Bannière sombre personnalisée (recommandé : 1200x300px) -->
-  <!-- <img src="assets/banner.png" alt="Banner" width="100%" /> -->
+  <!-- Bannière SVG dynamique aux couleurs de GitHub Dark -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58a6ff&height=200&section=header&text=Lenny%20Romet&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%E2%80%A2%20Systems%20%26%20Full-Stack%20Builder&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Banner" />
 
-  <h1>CLARYXXXXX</h1>
-
-  <p>
-    <strong>Étudiant en Informatique • Développeur Full-Stack & Systèmes</strong>
-  </p>
-
-  <p>
-    Je conçois des applications web performantes, des outils en ligne de commande et j'explore les architectures bas niveau.
-  </p>
+  <h1>
+    CLARYXXXXX
+  </h1>
 
 </div>
 
 ---
 
+### ⚡ Ce que je construis en ce moment
 
-### 🧰 Environnement & Stack
+* 🔭 **Projet phare — XTOP :** Je développe la prochaine génération de monitoring système en terminal. Tout ce que `htop` fait, mais repensé pour l'ère moderne : plus rapide, plus visuel, compatible Linux/Windows/MacOS et zéro compromis sur les performances. *Bientôt disponible.*
+* 🌱 **Explorations :** Programmation, système, optimisation bas niveau, architectures réseaux et la cybersécurité.
 
-Plutôt que des pourcentages arbitraires, voici les outils que j'utilise réellement au quotidien :
+---
 
-| Domaine | Technologies & Outils |
+### 🧰 Stack & Environnement
+
+<div align="center">
+  <br />
+  <!-- Icônes modernes arrondies et harmonisées (skillicons.dev) -->
+  <img src="https://skillicons.dev/icons?i=c,python,js,ts,nodejs,express,vite,html,css,mysql,linux,nginx,git,vscode&perline=8" alt="Tech Stack" />
+  <br /><br />
+</div>
+
+| Catégorie | Outils & Technologies |
 | :--- | :--- |
-| **Langages** | `C` • `JavaScript` • `Python` • `SQL` • `Assembleur` |
+| **Langages** | `C` • `Python` • `JavaScript` • `SQL` |
 | **Web & Backend** | `Node.js` • `Express` • `Vite` • `HTML5 / CSS3` • `REST APIs` |
-| **Système & Infra** | `Linux` • `Nginx` • `MySQL` • `Git` • `WSL` • `SSH` |
-
+| **Système & Infra** | `Linux` • `Nginx` • `MySQL` • `Git` |
 
 ---
 
-### 📊 Activité GitHub
+### 📌 Projets mis en avant
 
-<div align="center">
-  <!-- Remplace ClaryXV par ton identifiant GitHub exact -->
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ClaryXV&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ClaryXV&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/ClaryXV/">XTOP</a> <sub><code>WIP</code></sub></h3>
+      <p>Moniteur de ressources système nouvelle génération en terminal. Conçu pour surpasser les outils classiques avec une lecture instantanée, une empreinte minimale et des fonctionnalités inédites.</p>
+      <p><code>System</code> • <code>CLI</code> • <code>Performance</code></p>
+    </td>
+  </tr>
+</table>
 
-<br />
+---
 
-<div align="center">
-  <sub>Construit avec caféine, curiosité et beaucoup de terminaux ouverts.</sub>
-</div>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TON_PSEUDO&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top La</div>
