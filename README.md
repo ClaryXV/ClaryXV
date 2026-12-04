@@ -23,7 +23,6 @@
 
 <div align="center">
   <br />
-  <!-- Modern rounded and harmonized icons (skillicons.dev) -->
-  <img src="https://skillicons.dev/icons?i=c,python,js,nodejs,express,vite,html,css,mysql,linux,nginx,git,vscode&perline=8" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=c,python,js,nodejs,express,vite,html,css,mysql,linux,nginx,bash,git,vscode&perline=7" alt="Tech Stack" />
   <br /><br />
 </div>
