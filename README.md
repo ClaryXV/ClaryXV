@@ -27,9 +27,3 @@
   <img src="https://skillicons.dev/icons?i=c,python,js,nodejs,express,vite,html,css,mysql,linux,nginx,git,vscode&perline=8" alt="Tech Stack" />
   <br /><br />
 </div>
-
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Languages** | `C` • `Python` • `JavaScript` • `SQL` |
-| **Web & Backend** | `Node.js` • `Express` • `Vite` • `HTML5 / CSS3` • `REST APIs` |
-| **Systems & Infra** | `Linux` • `Nginx` • `MySQL` • `Git` |
